@@ -1,0 +1,30 @@
+C++ Complete Course
+
+HOW TO THIS COURSE IS DIFFERENT ?
+
+-> Complete + Avoid useless repititive stuff
+-> Easy to learn + Enjoyable
+-> For absolute beginners
+-> Exercises quizzes + with solutions
+
+This chapter: 
+
+(1) What is programming & Why C++ ?
+
+Programming: It's a written strp-by-step instructions (called code) that tells a computer how to do a task or solve a problem.
+
+Why C++ ?
+-> Fast execution 
+-> Object-Oriented Programming 
+-> STL (Standard Template Library)
+-> Memory Control 
+-> Competitive Programming 
+
+(2) Installation of VS Code (already done btw 🥀)
+
+(3) Installation of g++ or compiler (already done xD)
+
+(4) Compilaton of C++ code (yet to come)
+
+(5) First program + Execute in C++ (yet to come) 
+
