@@ -1,0 +1,67 @@
+# Variables in C++
+
+-> A varialbe is a container to hold data
+-> Variables can be of various types. Primarly we have these types in C++: 
+    1. int
+    2. float
+    3. char 
+    4. double 
+    5. boolean 
+-> int sum = 34; means "sum" is an integer variable which holds value 34 in memory 
+
+
+
+# Rules to declare variables in C++ 
+
+-> Variable names in C__ can range from 1 to 255 characters;
+-> All variabel names must begin with a letter of the alphabet or an underscore(_)
+-> After the first letter; variabel names can also contain letters and numbers 
+-> Variables names are case sensitive.
+-> No spaces or special characters are allowed.
+-> You can't use a C++ keyword (a reserved word) as a variable name 
+
+
+# Syntax for Declaring Variables in C++
+
+-> data_type variable_name = value;
+-> e.g, int a = 6, b = 4;
+-> Based on scope, varialbe can be classified into two types: 
+    1. Local Variables 
+    2. Global Variables 
+
+
+# Varialbe Scope 
+
+-> Scope of a varible is the region in code where the existence of varialbe is valid.
+-> Based on scope we have local and variable in C++
+-> Local Variable: Local variables are declared inside the braces of any function and can be accesssed only from there.
+-> Global Variable: Global variables are decalred outside any function and can be accessed from anywhere.
+-> Can global and local variable have same name in C++ ? 
+    YES, but local will get more priority 
+
+
+# C++ Data types
+
+-> Data types define the type of data a variable can hold, for example an integer variable can hold integer data, a character type variable can hold character data etc.
+-> Data types in C++ are categorised in 3 groups: 
+    1. Built-in
+    2. User-defined
+    3. Derived 
+
+
+# Built-in datatypes in C++
+    1. int (integer) 
+    2. float (decimal number)
+    3. char (single character)
+    4. double (high-precision decimal)
+    5. bool (true, false)
+
+# User-defined datatypes in C++
+    1. strcut
+    2. union
+    3. enum
+
+# Derived Data-Types in C++
+    1. array
+    2. function
+    3. pointer 
