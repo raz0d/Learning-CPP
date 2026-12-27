@@ -1,0 +1,28 @@
+Today's Goal: 
+
+    1. Variable
+    2. Comments
+
+Difference between LOW LEVEL & HIGH LEVEL:
+
+IN MY LANGUAGE: the perspective through which you're looking a process or programming language is the level through which you're looking 
+e.g, if search smthg on google, google send a result from the server (the way we're watching this process rn is in HIGH LEVEL)
+AND, if we go deeper in this search process and see how everything works at 0 and 1 combination (now, this is in LOW LEVEL)
+
+BOOK DEFINITION: high-level languages read more like human language and hide hardware details, while low-level languages sit close to the processor and give direct control over memory and hardware
+
+
+High Level Language: Away from Hardware
+Low Level Language: Close to Hardware
+
+1. VARIABLE:    
+    Containers to store your data.
+    Variables are of different datatype
+    int, float, char etc
+
+2. COMMETNS: 
+    A line in the program that program ignores
+    Syntax: "// this is a single line comment"
+    /*
+        This is a multi-line comment
+    */ 
