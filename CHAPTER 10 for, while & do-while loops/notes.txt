@@ -1,0 +1,24 @@
+# Loops in C++ 
+
+There are 3 types of loops in C++ 
+    1. for loop
+    2. while loop
+    3. do-while loop
+
+# Syntax of for loop:
+
+    for (initialization; condition; updation) {
+        /*CODE*/
+    }
+
+# Syntax of while loop
+
+    while (condition) {
+        C++ statements;
+    }
+
+# Syntax of do-while loop 
+
+    do {
+        C++ statements;
+    } while (condition);
