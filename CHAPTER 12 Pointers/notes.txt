@@ -1,0 +1,9 @@
+What is a pointer ?
+
+-> A data type which holds the address of other datatypes
+
+Syntax:
+    int *pointer_name = &int_name;
+
+& --> Address of Operator
+* --> Dereference Operator
