@@ -1,0 +1,40 @@
+# C++ Control Structures
+
+Basic control structures 
+    1. SEQUENCE STRUCTURE
+    2. SELECTION STRUCTURE
+    3. LOOP STRUCTURE 
+
+# SEQUENCE STRUCTURE
+    i. Entry 
+    ii. Action 1
+    iii. Action 2
+    iv. Action 4
+    v. Exit
+
+# SELECTION STRUCTURE
+    i. Entry 
+    ii. Condition Check 
+    iii. If True
+            iii.a. Condition 1
+         If False
+            iii.b. Condition 2
+    iv. Exit
+
+# LOOP STRUCTURE
+    i. Entry
+    ii. Condition Check
+        IF TRUE:
+        -> set of code
+        -> increment/decrement
+        -> condition check again
+        IF FALSE:
+        -> exit the loop 
+    iii. Exit 
+
+
+1. if-else statement
+
+2. if-else-ladder statement
+
+3. switch-case statemt 
