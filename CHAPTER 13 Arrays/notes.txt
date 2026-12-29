@@ -1,0 +1,33 @@
+What are Arrays in C++ ?
+
+-> An array is a collection of items of similar type stored in contiguous memory locations.
+
+-> Sometimes, a simple variable isn't enough to hold all the data
+
+-> For example, let's say we want to score the marks of 2500 students, having 2500 different variables for this task is not feasible.
+
+-> To solve this problem, we can define an array with size 2500 that can hold the marks of all students.
+
+# C++ Pointers and Arrays:
+
+for integers:
+    int a = 34;
+    int *ptr = &a;
+
+now ptr contains the address of "a"
+and, a contains an integer value
+
+for arrays: 
+    int arr[] = {1, 2, 3, 4};
+    int *ptr = arr;
+
+here, by default arr[] contains the address of the first element of the array
+
+
+# Pointer Arithematic
+
+address(new) = address(current) + i*sizeof(datatye);
+
+new address => p + i
+current address => p 
+
