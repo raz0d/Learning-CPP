@@ -1,0 +1,50 @@
+# Object Oriented Programming in C++ 
+
+Why OOPS ?
+
+-> C++ language was desgined with the main intention of adding object-oriented features to C language
+
+-> As the size of the program increases; readibility, maintibility and big free nature of the programs decreases. 
+
+-> This was the major problem with languages like C which relied upon the functions or procedures (hence the name procedural programming language)
+
+-> Aa a result, the possibility of not addressing the problem is an effective manner was high.
+
+-> Also, as data was almost neglected, data security was easily compromised.
+
+-> Using classes solves this problem by modelling program as a real world scenerio. 
+
+
+# Procedure Oriented Programming (POP)
+
+-> Consists of writing a set of instructions for the computer to follow
+-> Main focus is on functions and not on flow of data
+-> Functions can eitheer use global or local data
+-> Data moves openly from function to function 
+
+
+# Object Oriented Programming (OOP)
+
+-> Works on the concept of classes and objects
+-> A class is a template to create objects
+-> Treats data as a critical element
+-> Decomposes the problem in objects and builds data functions around the objects 
+
+
+# Basic Concepts in OOP 
+
+1. Classes - Basic template for creating objects
+2. Objects - Basic run time entities 
+3. Data Abstraction & Encapsulation - Wrapping data and functions into single unit.
+4. Inheritence - Properties of one class can be herited into others
+5. Polymorphism - Ability to take more than one forms.
+6. Dynamic Binding - Code which will execute is not known until the program runs.
+7. Message Passing - Object.message(Information) call format.
+
+
+# Benefits of OOP 
+
+-> Better code reusability using objects and Inheritence.
+-> Principle of data hiding helps biuld secure systems.
+-> Multiple objects can co-exist without any interference.
+-> Software complexity can be easily managed.
